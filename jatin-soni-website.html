@@ -1,0 +1,1088 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Jatin Soni — Fine Watches · Signature Perfumes · Creative Direction</title>
+<meta name="description" content="Jatin Soni — Curator of fine timepieces, creator of signature fragrances, and director of premium promotional content. Where luxury meets artistry."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=Jost:wght@200;300;400;500;600&family=Cormorant:ital,wght@1,300&display=swap" rel="stylesheet"/>
+<style>
+:root{
+  --obsidian:#080808;
+  --deep:#0E0E0E;
+  --ink:#141414;
+  --surface:#1A1A1A;
+  --surface2:#222222;
+  --border:rgba(255,255,255,0.07);
+  --border2:rgba(255,255,255,0.12);
+  --champagne:#C8A96E;
+  --champagne-light:#DEC48E;
+  --champagne-pale:#EDD9B0;
+  --champagne-ultra:rgba(200,169,110,0.08);
+  --silver:#A8A8A8;
+  --silver-soft:#6A6A6A;
+  --white:#F8F6F2;
+  --white-soft:rgba(248,246,242,0.85);
+  --white-dim:rgba(248,246,242,0.45);
+  --white-ghost:rgba(248,246,242,0.12);
+  --red-accent:#8B2635;
+  --radius:2px;
+  --radius-sm:1px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px;cursor:none}
+body{font-family:'Jost',sans-serif;background:var(--obsidian);color:var(--white);overflow-x:hidden;cursor:none}
+a{text-decoration:none;color:inherit;cursor:none}
+img{max-width:100%;display:block}
+button{cursor:none;border:none;background:none;font-family:inherit}
+
+/* ─── CUSTOM CURSOR ─── */
+.cursor{position:fixed;z-index:9999;pointer-events:none;mix-blend-mode:difference}
+.cursor-dot{width:6px;height:6px;background:var(--champagne);border-radius:50%;transform:translate(-50%,-50%);transition:transform .1s}
+.cursor-ring{width:36px;height:36px;border:1px solid rgba(200,169,110,0.5);border-radius:50%;transform:translate(-50%,-50%);transition:all .2s cubic-bezier(.4,0,.2,1)}
+body:has(a:hover) .cursor-ring,body:has(button:hover) .cursor-ring{transform:translate(-50%,-50%) scale(1.8);border-color:var(--champagne)}
+
+/* ─── TYPOGRAPHY ─── */
+h1,h2,h3,h4{font-family:'Cormorant Garamond',serif;line-height:1.1;font-weight:300}
+h1{font-size:clamp(3.5rem,8vw,8rem);letter-spacing:-.02em}
+h2{font-size:clamp(2.4rem,5vw,5rem);letter-spacing:-.015em}
+h3{font-size:clamp(1.6rem,3vw,2.6rem);font-weight:400}
+h4{font-size:1.2rem;font-weight:400;letter-spacing:.04em}
+p{line-height:1.85;color:var(--white-dim);font-weight:300}
+.serif-italic{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:300}
+.eyebrow{font-family:'Jost',sans-serif;font-size:.62rem;font-weight:500;letter-spacing:.25em;text-transform:uppercase;color:var(--champagne)}
+.display{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(1rem,2.5vw,1.4rem);letter-spacing:.06em;line-height:1.6;color:var(--white-dim)}
+
+/* ─── LAYOUT ─── */
+.container{max-width:1320px;margin:0 auto;padding:0 48px}
+.section{padding:140px 0}
+@media(max-width:768px){.container{padding:0 24px}.section{padding:80px 0}}
+
+/* ─── GRAIN OVERLAY ─── */
+body::before{content:'';position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.025;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");background-size:200px 200px}
+
+/* ─── BUTTONS ─── */
+.btn{display:inline-flex;align-items:center;gap:12px;font-family:'Jost',sans-serif;font-size:.72rem;font-weight:500;letter-spacing:.2em;text-transform:uppercase;transition:all .35s cubic-bezier(.4,0,.2,1);cursor:none}
+.btn--gold{padding:16px 40px;background:var(--champagne);color:var(--obsidian);position:relative;overflow:hidden}
+.btn--gold::before{content:'';position:absolute;inset:0;background:var(--champagne-light);transform:translateX(-101%);transition:transform .4s cubic-bezier(.4,0,.2,1)}
+.btn--gold:hover::before{transform:translateX(0)}
+.btn--gold span{position:relative;z-index:1}
+.btn--ghost{padding:16px 40px;border:1px solid rgba(200,169,110,0.35);color:var(--champagne)}
+.btn--ghost:hover{background:var(--champagne-ultra);border-color:var(--champagne)}
+.btn--text{color:var(--champagne);padding:0;gap:8px}
+.btn--text:hover{gap:16px}
+.btn-arrow{width:28px;height:1px;background:var(--champagne);position:relative;transition:width .3s}
+.btn--text:hover .btn-arrow{width:40px}
+.btn-arrow::after{content:'';position:absolute;right:0;top:-3px;width:7px;height:7px;border-right:1px solid var(--champagne);border-top:1px solid var(--champagne);transform:rotate(45deg)}
+
+/* ─── NAV ─── */
+nav{position:fixed;top:0;left:0;right:0;z-index:1000;transition:all .5s}
+nav.scrolled{background:rgba(8,8,8,.96);backdrop-filter:blur(20px);border-bottom:1px solid var(--border)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;height:80px;padding:0 48px;max-width:1440px;margin:0 auto}
+.nav-logo{text-align:center}
+.nav-logo .name{font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:300;letter-spacing:.18em;text-transform:uppercase;color:var(--white)}
+.nav-logo .sub{font-size:.52rem;letter-spacing:.3em;text-transform:uppercase;color:var(--champagne);margin-top:2px;font-weight:500}
+.nav-left,.nav-right{display:flex;gap:36px;align-items:center}
+.nav-left a,.nav-right a{font-size:.65rem;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--white-dim);transition:color .3s}
+.nav-left a:hover,.nav-right a:hover,.nav-left a.active,.nav-right a.active{color:var(--champagne)}
+.nav-cta{padding:10px 24px;border:1px solid rgba(200,169,110,.3);font-size:.62rem;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--champagne);transition:all .3s}
+.nav-cta:hover{background:var(--champagne);color:var(--obsidian)}
+.hamburger{display:none;flex-direction:column;gap:6px;padding:4px}
+.hamburger span{width:28px;height:1px;background:var(--white);transition:all .3s}
+@media(max-width:1000px){.nav-left,.nav-right{display:none}.hamburger{display:flex}}
+
+/* ─── MOBILE MENU ─── */
+.mobile-menu{position:fixed;inset:0;background:var(--obsidian);z-index:999;transform:translateX(100%);transition:transform .5s cubic-bezier(.76,0,.24,1);display:flex;flex-direction:column;justify-content:center;padding:48px;border-left:1px solid var(--border)}
+.mobile-menu.open{transform:translateX(0)}
+.mobile-menu a{font-family:'Cormorant Garamond',serif;font-size:3rem;font-weight:300;color:var(--white-dim);padding:12px 0;border-bottom:1px solid var(--border);display:block;letter-spacing:.04em;transition:color .3s}
+.mobile-menu a:hover{color:var(--champagne)}
+
+/* ─── HERO ─── */
+.hero{height:100vh;min-height:700px;position:relative;display:flex;align-items:flex-end;overflow:hidden;background:var(--obsidian)}
+.hero-bg-pattern{position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent,transparent 79px,rgba(200,169,110,.025) 80px),repeating-linear-gradient(90deg,transparent,transparent 79px,rgba(200,169,110,.025) 80px)}
+.hero-center-line{position:absolute;top:0;left:50%;width:1px;height:100%;background:linear-gradient(to bottom,transparent,rgba(200,169,110,.15) 30%,rgba(200,169,110,.15) 70%,transparent);transform:translateX(-50%)}
+.hero-glow-l{position:absolute;left:-300px;top:50%;transform:translateY(-50%);width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,rgba(200,169,110,.06) 0%,transparent 70%)}
+.hero-glow-r{position:absolute;right:-200px;bottom:-100px;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(139,38,53,.08) 0%,transparent 70%)}
+.hero-content{position:relative;z-index:2;width:100%;padding:0 0 80px}
+.hero-inner{max-width:1320px;margin:0 auto;padding:0 48px;display:grid;grid-template-columns:1fr auto 1fr;align-items:end;gap:48px}
+.hero-left{padding-bottom:20px}
+.hero-left .eyebrow{margin-bottom:24px;display:block}
+.hero-tagline{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(.9rem,1.5vw,1.1rem);color:var(--white-dim);letter-spacing:.08em;line-height:2;border-left:1px solid var(--champagne);padding-left:20px;max-width:300px}
+.hero-center-content{text-align:center;padding-bottom:10px}
+.hero-title-main{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(4rem,10vw,10rem);letter-spacing:.05em;line-height:.9;color:var(--white)}
+.hero-title-main em{font-style:italic;color:var(--champagne)}
+.hero-divider{width:60px;height:1px;background:var(--champagne);margin:28px auto;opacity:.5}
+.hero-subtitle{font-size:.68rem;font-weight:500;letter-spacing:.28em;text-transform:uppercase;color:var(--champagne-pale);opacity:.7}
+.hero-right{text-align:right;padding-bottom:20px;display:flex;flex-direction:column;align-items:flex-end;gap:24px}
+.hero-stat{text-align:right}
+.hero-stat .n{font-family:'Cormorant Garamond',serif;font-size:2.8rem;font-weight:300;color:var(--white);line-height:1}
+.hero-stat .n em{color:var(--champagne);font-style:normal}
+.hero-stat .l{font-size:.6rem;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--silver-soft);margin-top:4px}
+.hero-stat-divider{width:30px;height:1px;background:var(--border2);align-self:flex-end}
+.hero-scroll{position:absolute;bottom:40px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:12px;z-index:3}
+.hero-scroll-text{font-size:.55rem;letter-spacing:.25em;text-transform:uppercase;color:var(--silver-soft);writing-mode:vertical-rl}
+.hero-scroll-line{width:1px;height:60px;background:linear-gradient(var(--champagne),transparent);animation:scrollFlow 2.5s ease-in-out infinite}
+@keyframes scrollFlow{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+@media(max-width:768px){.hero-inner{grid-template-columns:1fr}.hero-left,.hero-right{display:none}.hero-center-content{padding-bottom:0}.hero-title-main{font-size:5rem}}
+
+/* ─── THREE PILLARS STRIP ─── */
+.pillars{background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.pillars-inner{display:flex;max-width:1440px;margin:0 auto}
+.pillar{flex:1;padding:40px 48px;border-right:1px solid var(--border);cursor:none;transition:background .4s;position:relative;overflow:hidden}
+.pillar::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,var(--champagne-ultra),transparent);opacity:0;transition:opacity .4s}
+.pillar:hover::before{opacity:1}
+.pillar:last-child{border-right:none}
+.pillar-num{font-family:'Cormorant Garamond',serif;font-size:.85rem;font-weight:300;color:var(--champagne);letter-spacing:.1em;margin-bottom:12px}
+.pillar-title{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:400;margin-bottom:8px}
+.pillar-sub{font-size:.68rem;letter-spacing:.15em;text-transform:uppercase;color:var(--silver-soft)}
+@media(max-width:768px){.pillars-inner{flex-direction:column}.pillar{border-right:none;border-bottom:1px solid var(--border)}}
+
+/* ─── SECTION HEADER ─── */
+.sec-head{margin-bottom:80px}
+.sec-head.center{text-align:center}
+.sec-head .eyebrow{display:block;margin-bottom:20px}
+.sec-head h2{margin-bottom:20px}
+.sec-head .display{max-width:600px}
+.sec-head.center .display{margin:0 auto}
+.sec-rule{width:40px;height:1px;background:var(--champagne);margin:24px 0;opacity:.6}
+.sec-head.center .sec-rule{margin:24px auto}
+
+/* ─── WATCHES ─── */
+.watches-hero{background:var(--surface);border:1px solid var(--border);padding:0;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;min-height:540px;margin-bottom:48px}
+.watch-hero-left{padding:80px 64px;display:flex;flex-direction:column;justify-content:center}
+.watch-hero-emoji{font-size:8rem;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--deep),var(--surface2));border-left:1px solid var(--border)}
+@media(max-width:768px){.watches-hero{grid-template-columns:1fr}.watch-hero-emoji{display:none}}
+.watch-filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:48px}
+.watch-filter-btn{padding:9px 22px;border:1px solid var(--border2);font-size:.63rem;letter-spacing:.18em;text-transform:uppercase;font-family:'Jost',sans-serif;font-weight:500;color:var(--white-dim);background:transparent;transition:all .3s;cursor:none}
+.watch-filter-btn:hover,.watch-filter-btn.active{border-color:var(--champagne);color:var(--champagne);background:var(--champagne-ultra)}
+.watch-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1px;background:var(--border)}
+.watch-card{background:var(--deep);padding:0;overflow:hidden;transition:all .4s;position:relative;cursor:none}
+.watch-card:hover{background:var(--surface)}
+.watch-card-img{height:220px;display:flex;align-items:center;justify-content:center;font-size:5rem;background:linear-gradient(135deg,var(--obsidian),var(--surface));position:relative;border-bottom:1px solid var(--border)}
+.watch-card-tag{position:absolute;top:16px;right:16px;padding:4px 12px;font-size:.58rem;letter-spacing:.18em;text-transform:uppercase;font-weight:500;font-family:'Jost',sans-serif}
+.tag-limited{background:var(--red-accent);color:var(--white)}
+.tag-new{background:var(--champagne);color:var(--obsidian)}
+.tag-exclusive{border:1px solid var(--champagne);color:var(--champagne)}
+.watch-card-body{padding:28px}
+.watch-brand{font-size:.6rem;letter-spacing:.22em;text-transform:uppercase;color:var(--champagne);margin-bottom:6px}
+.watch-name{font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:400;margin-bottom:4px;color:var(--white)}
+.watch-ref{font-size:.6rem;letter-spacing:.15em;color:var(--silver-soft);margin-bottom:16px}
+.watch-price{font-family:'Cormorant Garamond',serif;font-size:1.8rem;font-weight:300;color:var(--champagne-light);margin-bottom:16px}
+.watch-specs{display:flex;gap:20px;flex-wrap:wrap;padding-top:16px;border-top:1px solid var(--border)}
+.watch-spec{font-size:.62rem;letter-spacing:.1em;color:var(--silver-soft)}
+.watch-card-footer{padding:0 28px 24px;display:flex;gap:10px}
+.wc-btn{flex:1;padding:11px;font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;font-family:'Jost',sans-serif;font-weight:500;text-align:center;transition:all .3s;cursor:none}
+.wc-btn.primary{background:var(--champagne);color:var(--obsidian)}
+.wc-btn.primary:hover{background:var(--champagne-light)}
+.wc-btn.ghost{border:1px solid var(--border2);color:var(--white-dim)}
+.wc-btn.ghost:hover{border-color:var(--champagne);color:var(--champagne)}
+
+/* ─── PERFUMES ─── */
+.perf-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1px;background:var(--border)}
+.perf-card{background:var(--deep);overflow:hidden;transition:all .5s;cursor:none;position:relative}
+.perf-card:hover{background:var(--surface)}
+.perf-card-img{height:300px;display:flex;align-items:center;justify-content:center;font-size:6rem;position:relative;overflow:hidden}
+.perf-card-img::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at center bottom,var(--champagne-ultra) 0%,transparent 70%)}
+.perf-card-img::after{content:'';position:absolute;bottom:0;left:0;right:0;height:80px;background:linear-gradient(transparent,var(--deep));transition:background .5s}
+.perf-card:hover .perf-card-img::after{background:linear-gradient(transparent,var(--surface))}
+.perf-gender-tag{position:absolute;top:16px;left:16px;padding:4px 12px;font-size:.58rem;letter-spacing:.18em;text-transform:uppercase;font-weight:500;font-family:'Jost',sans-serif;border:1px solid var(--border2);color:var(--white-dim)}
+.perf-card-body{padding:28px}
+.perf-house{font-size:.58rem;letter-spacing:.22em;text-transform:uppercase;color:var(--champagne);margin-bottom:8px}
+.perf-name{font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:300;letter-spacing:.04em;margin-bottom:4px}
+.perf-accord{font-size:.63rem;color:var(--silver-soft);letter-spacing:.1em;font-style:italic;margin-bottom:16px}
+.perf-price{font-family:'Cormorant Garamond',serif;font-size:1.7rem;font-weight:300;color:var(--champagne-light);margin-bottom:12px}
+.perf-notes{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:20px}
+.perf-note{padding:3px 10px;border:1px solid var(--border);font-size:.58rem;letter-spacing:.12em;color:var(--silver-soft)}
+.perf-cta{width:100%;padding:13px;font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;font-family:'Jost',sans-serif;font-weight:500;background:transparent;border:1px solid rgba(200,169,110,.25);color:var(--champagne);transition:all .35s;cursor:none}
+.perf-cta:hover{background:var(--champagne);color:var(--obsidian)}
+
+/* ─── VIDEO / CREATIVE ─── */
+.vid-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--border)}
+.vid-card{background:var(--deep);aspect-ratio:16/9;display:flex;align-items:flex-end;position:relative;overflow:hidden;cursor:none}
+.vid-card:nth-child(1){grid-column:span 2;aspect-ratio:21/7}
+.vid-bg{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:6rem;background:linear-gradient(135deg,var(--obsidian),var(--surface));transition:transform .6s cubic-bezier(.4,0,.2,1)}
+.vid-card:hover .vid-bg{transform:scale(1.04)}
+.vid-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.85) 0%,rgba(0,0,0,.2) 50%,transparent 100%)}
+.vid-content{position:relative;z-index:2;padding:32px;width:100%}
+.vid-cat{font-size:.58rem;letter-spacing:.22em;text-transform:uppercase;color:var(--champagne);margin-bottom:8px}
+.vid-title{font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:300}
+.vid-card:nth-child(1) .vid-title{font-size:2.4rem}
+.vid-meta{font-size:.6rem;letter-spacing:.1em;color:var(--white-dim);margin-top:6px}
+.play-circle{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:64px;height:64px;border:1px solid rgba(200,169,110,.4);border-radius:50%;display:flex;align-items:center;justify-content:center;transition:all .4s;z-index:3}
+.vid-card:hover .play-circle{background:rgba(200,169,110,.15);border-color:var(--champagne);transform:translate(-50%,-50%) scale(1.1)}
+.play-circle svg{width:18px;height:18px;fill:var(--champagne);margin-left:3px}
+@media(max-width:768px){.vid-grid{grid-template-columns:1fr}.vid-card:nth-child(1){grid-column:span 1;aspect-ratio:16/9}}
+
+/* ─── ABOUT ─── */
+.about-layout{display:grid;grid-template-columns:1fr 1fr;gap:0;background:var(--border);min-height:600px}
+.about-visual{background:linear-gradient(135deg,var(--deep),var(--surface));display:flex;align-items:center;justify-content:center;font-size:10rem;border-right:1px solid var(--border);position:relative;overflow:hidden}
+.about-visual::before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(45deg,transparent,transparent 30px,rgba(200,169,110,.015) 30px,rgba(200,169,110,.015) 31px)}
+.about-text{padding:80px 64px;display:flex;flex-direction:column;justify-content:center}
+.about-quote{font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:300;font-style:italic;line-height:1.5;color:var(--white-soft);border-left:1px solid var(--champagne);padding-left:28px;margin:32px 0}
+.about-meta{display:flex;gap:48px;margin-top:40px;padding-top:40px;border-top:1px solid var(--border)}
+.about-meta-item .n{font-family:'Cormorant Garamond',serif;font-size:2.4rem;font-weight:300;color:var(--champagne-light)}
+.about-meta-item .l{font-size:.58rem;letter-spacing:.18em;text-transform:uppercase;color:var(--silver-soft);margin-top:4px}
+@media(max-width:768px){.about-layout{grid-template-columns:1fr}.about-visual{min-height:200px}.about-text{padding:40px 28px}}
+
+/* ─── TESTIMONIALS ─── */
+.test-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border)}
+@media(max-width:768px){.test-grid{grid-template-columns:1fr}}
+.test-card{background:var(--surface);padding:48px;transition:background .4s}
+.test-card:hover{background:var(--surface2)}
+.test-stars{display:flex;gap:4px;margin-bottom:24px}
+.test-star{color:var(--champagne);font-size:.85rem}
+.test-quote{font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-weight:300;font-style:italic;line-height:1.7;color:var(--white-soft);margin-bottom:28px}
+.test-divider{width:24px;height:1px;background:var(--champagne);margin-bottom:20px;opacity:.5}
+.test-author-name{font-size:.78rem;font-weight:500;letter-spacing:.1em;color:var(--white)}
+.test-author-role{font-size:.62rem;letter-spacing:.15em;text-transform:uppercase;color:var(--champagne);margin-top:4px}
+
+/* ─── CONTACT ─── */
+.contact-split{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--border)}
+.contact-info-side{background:var(--surface);padding:80px 64px}
+.contact-form-side{background:var(--deep);padding:80px 64px}
+.contact-detail{margin-bottom:40px;padding-bottom:40px;border-bottom:1px solid var(--border)}
+.contact-detail:last-of-type{border-bottom:none}
+.contact-detail .eyebrow{margin-bottom:10px;display:block}
+.contact-detail h4{font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:400;margin-bottom:4px}
+.contact-detail p{font-size:.85rem}
+@media(max-width:768px){.contact-split{grid-template-columns:1fr}.contact-info-side,.contact-form-side{padding:40px 24px}}
+
+/* ─── FORM ─── */
+.form-field{margin-bottom:28px}
+.form-field label{display:block;font-size:.6rem;letter-spacing:.22em;text-transform:uppercase;color:var(--champagne);margin-bottom:10px;font-weight:500}
+.form-field input,.form-field select,.form-field textarea{width:100%;padding:14px 0;background:transparent;border:none;border-bottom:1px solid var(--border2);font-family:'Jost',sans-serif;font-size:.9rem;font-weight:300;color:var(--white);outline:none;transition:border-color .3s}
+.form-field input:focus,.form-field select:focus,.form-field textarea:focus{border-bottom-color:var(--champagne)}
+.form-field input::placeholder,.form-field textarea::placeholder{color:var(--silver-soft)}
+.form-field select option{background:var(--surface);color:var(--white)}
+.form-field textarea{min-height:100px;resize:none}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+@media(max-width:500px){.form-row{grid-template-columns:1fr}}
+.form-submit{width:100%;padding:18px;background:var(--champagne);color:var(--obsidian);font-family:'Jost',sans-serif;font-size:.68rem;font-weight:600;letter-spacing:.25em;text-transform:uppercase;border:none;cursor:none;transition:all .35s;margin-top:8px}
+.form-submit:hover{background:var(--champagne-light)}
+
+/* ─── BLOG ─── */
+.blog-grid{display:grid;grid-template-columns:2fr 1fr;gap:1px;background:var(--border)}
+.blog-featured{background:var(--deep);position:relative;cursor:none;overflow:hidden}
+.blog-featured-img{height:360px;display:flex;align-items:center;justify-content:center;font-size:8rem;background:linear-gradient(135deg,var(--obsidian),var(--surface));border-bottom:1px solid var(--border);transition:transform .6s}
+.blog-featured:hover .blog-featured-img{transform:scale(1.03)}
+.blog-featured-body{padding:40px}
+.blog-list{display:flex;flex-direction:column;gap:1px}
+.blog-list-item{background:var(--deep);padding:28px 32px;cursor:none;transition:background .3s;border-bottom:1px solid var(--border)}
+.blog-list-item:hover{background:var(--surface)}
+.blog-list-item:last-child{border-bottom:none}
+.blog-list-emoji{font-size:2rem;margin-bottom:12px}
+.blog-cat-tag{font-size:.58rem;letter-spacing:.2em;text-transform:uppercase;color:var(--champagne);margin-bottom:8px}
+.blog-title-card{font-family:'Cormorant Garamond',serif;font-size:1.15rem;font-weight:400;line-height:1.35;margin-bottom:8px}
+.blog-meta-row{font-size:.62rem;letter-spacing:.1em;color:var(--silver-soft)}
+@media(max-width:768px){.blog-grid{grid-template-columns:1fr}}
+
+/* ─── FAQ ─── */
+.faq-wrap{max-width:800px;margin:0 auto}
+.faq-item{border-bottom:1px solid var(--border)}
+.faq-q{width:100%;text-align:left;padding:28px 0;display:flex;justify-content:space-between;align-items:center;font-family:'Cormorant Garamond',serif;font-size:1.15rem;font-weight:400;color:var(--white-soft);cursor:none;transition:color .3s}
+.faq-q:hover{color:var(--champagne)}
+.faq-icon{width:28px;height:28px;border:1px solid var(--border2);display:flex;align-items:center;justify-content:center;color:var(--champagne);font-size:1.1rem;transition:all .4s;flex-shrink:0}
+.faq-item.open .faq-icon{transform:rotate(45deg);border-color:var(--champagne)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .4s ease,padding .3s}
+.faq-item.open .faq-a{max-height:200px;padding-bottom:24px}
+.faq-a p{font-size:.9rem;font-weight:300;color:var(--white-dim);line-height:1.9;padding-left:0}
+
+/* ─── WA FLOAT ─── */
+.wa-float{position:fixed;bottom:32px;right:32px;z-index:500;display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+.wa-label{background:var(--surface);border:1px solid var(--border2);color:var(--white-dim);padding:8px 16px;font-size:.62rem;letter-spacing:.15em;text-transform:uppercase;opacity:0;transform:translateX(8px);transition:all .3s}
+.wa-float:hover .wa-label{opacity:1;transform:translateX(0)}
+.wa-btn{width:56px;height:56px;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 24px rgba(37,211,102,.3);transition:all .3s}
+.wa-btn:hover{transform:scale(1.08)}
+.wa-btn svg{width:26px;height:26px}
+
+/* ─── FOOTER ─── */
+footer{background:var(--obsidian);border-top:1px solid var(--border)}
+.footer-top{padding:100px 0 60px;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:60px;max-width:1320px;margin:0 auto;padding-left:48px;padding-right:48px}
+.footer-brand .name{font-family:'Cormorant Garamond',serif;font-size:1.8rem;font-weight:300;letter-spacing:.1em;text-transform:uppercase;color:var(--white);margin-bottom:8px}
+.footer-brand .tag{font-size:.58rem;letter-spacing:.25em;text-transform:uppercase;color:var(--champagne);margin-bottom:20px}
+.footer-brand p{font-size:.82rem;font-weight:300;max-width:280px}
+.footer-col h5{font-size:.58rem;letter-spacing:.25em;text-transform:uppercase;color:var(--champagne);margin-bottom:24px;font-weight:500;font-family:'Jost',sans-serif}
+.footer-col a{display:block;font-size:.8rem;font-weight:300;color:var(--white-dim);margin-bottom:12px;transition:color .3s;letter-spacing:.04em}
+.footer-col a:hover{color:var(--champagne)}
+.footer-bottom{max-width:1320px;margin:0 auto;padding:28px 48px;border-top:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;gap:16px}
+.footer-bottom p{font-size:.65rem;letter-spacing:.1em;color:var(--silver-soft)}
+.social-row{display:flex;gap:20px}
+.social-link{width:32px;height:32px;border:1px solid var(--border2);display:flex;align-items:center;justify-content:center;transition:all .3s}
+.social-link:hover{border-color:var(--champagne)}
+.social-link svg{width:14px;height:14px;fill:var(--silver-soft);transition:fill .3s}
+.social-link:hover svg{fill:var(--champagne)}
+@media(max-width:768px){.footer-top{grid-template-columns:1fr 1fr;padding:48px 24px}.footer-bottom{flex-direction:column;padding:24px;text-align:center}}
+
+/* ─── PAGE ROUTING ─── */
+.page{display:none}
+.page.active{display:block}
+
+/* ─── TOAST ─── */
+.toast{position:fixed;top:100px;right:24px;z-index:2000;background:var(--surface);color:var(--white);padding:16px 28px;border:1px solid var(--border2);border-left:2px solid var(--champagne);box-shadow:0 8px 48px rgba(0,0,0,.5);transform:translateX(120%);transition:transform .45s cubic-bezier(.4,0,.2,1);font-size:.8rem;font-weight:300;letter-spacing:.04em;max-width:320px}
+.toast.show{transform:translateX(0)}
+
+/* ─── MODAL ─── */
+.modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,.85);backdrop-filter:blur(8px);z-index:3000;display:none;align-items:center;justify-content:center;padding:20px}
+.modal-overlay.open{display:flex}
+.modal{background:var(--surface);border:1px solid var(--border2);width:100%;max-width:580px;max-height:88vh;overflow-y:auto}
+.modal-head{padding:32px 40px;border-bottom:1px solid var(--border);display:flex;justify-content:space-between;align-items:center}
+.modal-head h3{font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:300}
+.modal-close{width:32px;height:32px;border:1px solid var(--border2);display:flex;align-items:center;justify-content:center;color:var(--silver-soft);cursor:none;transition:all .3s;font-size:.9rem}
+.modal-close:hover{border-color:var(--champagne);color:var(--champagne)}
+.modal-body{padding:32px 40px}
+.modal-foot{padding:20px 40px;border-top:1px solid var(--border);display:flex;justify-content:flex-end;gap:12px}
+.modal-foot .btn{font-size:.62rem;padding:12px 28px}
+
+/* ─── ANIMATIONS ─── */
+@keyframes fadeUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
+.hero .eyebrow,.hero-title-main,.hero-divider,.hero-subtitle,.hero-tagline,.hero-stat,.hero-scroll{opacity:0;animation:fadeUp 1s ease forwards}
+.hero .eyebrow{animation-delay:.3s}
+.hero-tagline{animation-delay:.4s}
+.hero-title-main{animation-delay:.5s}
+.hero-divider{animation-delay:.7s}
+.hero-subtitle{animation-delay:.85s}
+.hero-stat{animation-delay:.6s}
+.hero-scroll{animation-delay:1.2s}
+
+/* ─── MARQUEE ─── */
+.marquee-wrap{overflow:hidden;border-top:1px solid var(--border);border-bottom:1px solid var(--border);background:var(--surface);padding:18px 0}
+.marquee-track{display:flex;gap:0;animation:marquee 22s linear infinite;width:max-content}
+.marquee-item{padding:0 48px;font-size:.62rem;letter-spacing:.28em;text-transform:uppercase;color:var(--silver-soft);white-space:nowrap;border-right:1px solid var(--border)}
+.marquee-item em{color:var(--champagne);font-style:normal}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+</style>
+</head>
+<body>
+
+<!-- CUSTOM CURSOR -->
+<div class="cursor" id="cursorDot" style="position:fixed;top:0;left:0"><div class="cursor-dot"></div></div>
+<div class="cursor" id="cursorRing" style="position:fixed;top:0;left:0"><div class="cursor-ring"></div></div>
+
+<!-- NAV -->
+<nav id="mainNav">
+  <div class="nav-inner">
+    <div class="nav-left">
+      <a href="#" onclick="showPage('watches');return false" id="nav-watches">Watches</a>
+      <a href="#" onclick="showPage('perfumes');return false" id="nav-perfumes">Perfumes</a>
+    </div>
+    <div class="nav-logo">
+      <a href="#" onclick="showPage('home');return false">
+        <div class="name">Jatin Soni</div>
+        <div class="sub">Watches · Perfumes · Creative Direction</div>
+      </a>
+    </div>
+    <div class="nav-right">
+      <a href="#" onclick="showPage('creative');return false" id="nav-creative">Creative</a>
+      <a href="#" onclick="showPage('contact');return false" id="nav-contact">Contact</a>
+      <a href="#" class="nav-cta" onclick="showPage('contact');return false">Enquire</a>
+    </div>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#" onclick="showPage('home');toggleMenu()">Home</a>
+  <a href="#" onclick="showPage('watches');toggleMenu()">Watches</a>
+  <a href="#" onclick="showPage('perfumes');toggleMenu()">Perfumes</a>
+  <a href="#" onclick="showPage('creative');toggleMenu()">Creative</a>
+  <a href="#" onclick="showPage('about');toggleMenu()">About</a>
+  <a href="#" onclick="showPage('contact');toggleMenu()">Contact</a>
+</div>
+
+<!-- ══════════════════════════════════ -->
+<!-- HOME -->
+<!-- ══════════════════════════════════ -->
+<div class="page active" id="page-home">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg-pattern"></div>
+    <div class="hero-center-line"></div>
+    <div class="hero-glow-l"></div>
+    <div class="hero-glow-r"></div>
+    <div class="hero-content">
+      <div class="hero-inner">
+        <div class="hero-left">
+          <span class="eyebrow">Est. 2018 · India</span>
+          <p class="hero-tagline">Where time becomes<br/>an obsession, scent<br/>becomes identity, and<br/>visuals become legacy.</p>
+        </div>
+        <div class="hero-center-content">
+          <div class="hero-title-main">J<em>atin</em><br/>Soni</div>
+          <div class="hero-divider"></div>
+          <div class="hero-subtitle">Fine Watches · Signature Fragrances · Creative Direction</div>
+        </div>
+        <div class="hero-right">
+          <div class="hero-stat"><div class="n">300<em>+</em></div><div class="l">Timepieces Sold</div></div>
+          <div class="hero-stat-divider"></div>
+          <div class="hero-stat"><div class="n">12<em> Scents</em></div><div class="l">Signature Collection</div></div>
+          <div class="hero-stat-divider"></div>
+          <div class="hero-stat"><div class="n">5<em>M+</em></div><div class="l">Video Views</div></div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <div class="hero-scroll-line"></div>
+      <div class="hero-scroll-text">Scroll</div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span class="marquee-item"><em>Fine Watches</em></span>
+      <span class="marquee-item">Luxury Timepieces</span>
+      <span class="marquee-item"><em>Signature Perfumes</em></span>
+      <span class="marquee-item">Creative Direction</span>
+      <span class="marquee-item"><em>Promotional Films</em></span>
+      <span class="marquee-item">Brand Campaigns</span>
+      <span class="marquee-item"><em>Fine Watches</em></span>
+      <span class="marquee-item">Luxury Timepieces</span>
+      <span class="marquee-item"><em>Signature Perfumes</em></span>
+      <span class="marquee-item">Creative Direction</span>
+      <span class="marquee-item"><em>Promotional Films</em></span>
+      <span class="marquee-item">Brand Campaigns</span>
+    </div>
+  </div>
+
+  <!-- THREE PILLARS -->
+  <div class="pillars">
+    <div class="pillars-inner">
+      <a class="pillar" href="#" onclick="showPage('watches');return false">
+        <div class="pillar-num">01 —</div>
+        <div class="pillar-title">Fine Watches</div>
+        <div class="pillar-sub">Curated Luxury Timepieces</div>
+      </a>
+      <a class="pillar" href="#" onclick="showPage('perfumes');return false">
+        <div class="pillar-num">02 —</div>
+        <div class="pillar-title">Signature Perfumes</div>
+        <div class="pillar-sub">Bespoke Fragrances by Jatin</div>
+      </a>
+      <a class="pillar" href="#" onclick="showPage('creative');return false">
+        <div class="pillar-num">03 —</div>
+        <div class="pillar-title">Creative Direction</div>
+        <div class="pillar-sub">Promotional Films & Content</div>
+      </a>
+    </div>
+  </div>
+
+  <!-- WATCHES PREVIEW -->
+  <section class="section" style="background:var(--deep)">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">The Collection</span>
+        <h2>Fine <span style="font-style:italic;color:var(--champagne)">Timepieces</span></h2>
+        <div class="sec-rule"></div>
+        <p class="display">Every watch tells a story of craftsmanship, precision, and timeless elegance. Curated personally by Jatin.</p>
+      </div>
+      <div class="watch-grid" id="homeWatchGrid"></div>
+      <div style="text-align:center;margin-top:64px">
+        <a href="#" class="btn btn--ghost" onclick="showPage('watches');return false"><span>Explore Full Collection</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PERFUMES PREVIEW -->
+  <section class="section" style="background:var(--obsidian)">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">House of Jatin</span>
+        <h2>Signature <span style="font-style:italic;color:var(--champagne)">Fragrances</span></h2>
+        <div class="sec-rule"></div>
+        <p class="display">Each fragrance is an olfactory autobiography — crafted with rare ingredients, bottled in artisan glass, worn by those who dare to be unforgettable.</p>
+      </div>
+      <div class="perf-grid" id="homePerfGrid"></div>
+      <div style="text-align:center;margin-top:64px">
+        <a href="#" class="btn btn--gold" onclick="showPage('perfumes');return false"><span>Shop All Fragrances</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CREATIVE PREVIEW -->
+  <section class="section" style="background:var(--deep)">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Creative Direction</span>
+        <h2>Promotional <span style="font-style:italic;color:var(--champagne)">Films</span></h2>
+        <div class="sec-rule"></div>
+        <p class="display">From luxury brand campaigns to product films — storytelling that stops the scroll and commands attention.</p>
+      </div>
+      <div class="vid-grid" id="homeVidGrid"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT STRIP -->
+  <section class="section" style="background:var(--obsidian);padding:0">
+    <div class="about-layout">
+      <div class="about-visual">🕰️</div>
+      <div class="about-text">
+        <span class="eyebrow">The Visionary</span>
+        <h2 style="margin-top:16px">Jatin <span style="color:var(--champagne);font-style:italic">Soni</span></h2>
+        <div class="sec-rule" style="margin:24px 0"></div>
+        <p>Jatin Soni is a connoisseur of the finer things in life. His journey began with a singular obsession — watches. Over a decade, that passion expanded into creating signature fragrances and eventually directing some of the most visually striking promotional content in India.</p>
+        <div class="about-quote">"Luxury is not about price. It is about intention, craft, and the feeling it leaves behind."</div>
+        <div class="about-meta">
+          <div class="about-meta-item"><div class="n">300<span style="color:var(--champagne)">+</span></div><div class="l">Watches Sold</div></div>
+          <div class="about-meta-item"><div class="n">12</div><div class="l">Fragrances</div></div>
+          <div class="about-meta-item"><div class="n">5M<span style="color:var(--champagne)">+</span></div><div class="l">Content Views</div></div>
+        </div>
+        <div style="margin-top:40px">
+          <a href="#" class="btn btn--text" onclick="showPage('about');return false">Read Full Story <span class="btn-arrow"></span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section" style="background:var(--ink)">
+    <div class="container">
+      <div class="sec-head center">
+        <span class="eyebrow">Clientele Speaks</span>
+        <h2>Words of <span style="font-style:italic;color:var(--champagne)">Distinction</span></h2>
+        <div class="sec-rule" style="margin:24px auto"></div>
+      </div>
+      <div class="test-grid" id="testGrid"></div>
+    </div>
+  </section>
+
+</div>
+
+<!-- ══════════════════════════════════ -->
+<!-- WATCHES PAGE -->
+<!-- ══════════════════════════════════ -->
+<div class="page" id="page-watches" style="padding-top:80px">
+  <div style="background:var(--deep);padding:100px 0 60px;border-bottom:1px solid var(--border)">
+    <div class="container">
+      <span class="eyebrow" style="display:block;margin-bottom:20px">The Collection</span>
+      <h1>Fine <em style="color:var(--champagne)">Watches</em></h1>
+      <p style="margin-top:16px;max-width:500px;font-size:.9rem">Every timepiece curated, verified, and presented with the care it deserves. From Swiss precision to Japanese artistry.</p>
+    </div>
+  </div>
+  <section class="section" style="background:var(--obsidian);padding-top:60px">
+    <div class="container">
+      <div class="watch-filters" id="watchFiltersBar">
+        <button class="watch-filter-btn active" onclick="filterWatches('all',this)">All Watches</button>
+        <button class="watch-filter-btn" onclick="filterWatches('Swiss',this)">Swiss Made</button>
+        <button class="watch-filter-btn" onclick="filterWatches('Japanese',this)">Japanese</button>
+        <button class="watch-filter-btn" onclick="filterWatches('Luxury',this)">Ultra Luxury</button>
+        <button class="watch-filter-btn" onclick="filterWatches('Sport',this)">Sport</button>
+        <button class="watch-filter-btn" onclick="filterWatches('Dress',this)">Dress Watch</button>
+        <button class="watch-filter-btn" style="background:var(--champagne-ultra);border-color:var(--champagne);color:var(--champagne)" onclick="openAdminModal('watch')">+ Add Watch</button>
+      </div>
+      <div id="watchResultsCount" style="font-size:.65rem;letter-spacing:.15em;text-transform:uppercase;color:var(--silver-soft);margin-bottom:40px"></div>
+      <div class="watch-grid" id="allWatchGrid"></div>
+    </div>
+  </section>
+</div>
+
+<!-- ══════════════════════════════════ -->
+<!-- PERFUMES PAGE -->
+<!-- ══════════════════════════════════ -->
+<div class="page" id="page-perfumes" style="padding-top:80px">
+  <div style="background:var(--deep);padding:100px 0 60px;border-bottom:1px solid var(--border)">
+    <div class="container">
+      <span class="eyebrow" style="display:block;margin-bottom:20px">House of Jatin</span>
+      <h1>Signature <em style="color:var(--champagne)">Perfumes</em></h1>
+      <p style="margin-top:16px;max-width:500px;font-size:.9rem">Twelve olfactory masterpieces. Each one a chapter of Jatin's story — raw, refined, and utterly unforgettable.</p>
+    </div>
+  </div>
+  <section class="section" style="background:var(--obsidian);padding-top:60px">
+    <div class="container">
+      <div class="watch-filters">
+        <button class="watch-filter-btn active" onclick="filterPerfs('all',this)">All Fragrances</button>
+        <button class="watch-filter-btn" onclick="filterPerfs('Men',this)">For Him</button>
+        <button class="watch-filter-btn" onclick="filterPerfs('Women',this)">For Her</button>
+        <button class="watch-filter-btn" onclick="filterPerfs('Unisex',this)">Unisex</button>
+        <button class="watch-filter-btn" style="background:var(--champagne-ultra);border-color:var(--champagne);color:var(--champagne)" onclick="openAdminModal('perfume')">+ Add Fragrance</button>
+      </div>
+      <div class="perf-grid" id="allPerfGrid"></div>
+    </div>
+  </section>
+</div>
+
+<!-- ══════════════════════════════════ -->
+<!-- CREATIVE PAGE -->
+<!-- ══════════════════════════════════ -->
+<div class="page" id="page-creative" style="padding-top:80px">
+  <div style="background:var(--deep);padding:100px 0 60px;border-bottom:1px solid var(--border)">
+    <div class="container">
+      <span class="eyebrow" style="display:block;margin-bottom:20px">Creative Direction</span>
+      <h1>Promotional <em style="color:var(--champagne)">Films</em></h1>
+      <p style="margin-top:16px;max-width:500px;font-size:.9rem">Visual storytelling that transcends the ordinary. Brand films, product reveals, campaigns that define aesthetics.</p>
+    </div>
+  </div>
+  <section class="section" style="background:var(--obsidian);padding-top:60px">
+    <div class="container">
+      <div class="vid-grid" id="allVidGrid"></div>
+      <div style="margin-top:80px">
+        <div class="sec-head center">
+          <span class="eyebrow">Services Offered</span>
+          <h2 style="font-size:2.5rem">What I <span style="font-style:italic;color:var(--champagne)">Create</span></h2>
+          <div class="sec-rule" style="margin:24px auto"></div>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1px;background:var(--border);margin-top:48px">
+          <div style="background:var(--surface);padding:40px 32px">
+            <div style="font-size:2.5rem;margin-bottom:16px">🎬</div>
+            <div class="pillar-title" style="font-size:1.2rem;margin-bottom:8px">Promotional Films</div>
+            <p style="font-size:.82rem">Full-length brand films that tell your story with cinematic quality.</p>
+          </div>
+          <div style="background:var(--surface);padding:40px 32px">
+            <div style="font-size:2.5rem;margin-bottom:16px">🕰️</div>
+            <div class="pillar-title" style="font-size:1.2rem;margin-bottom:8px">Watch Reviews</div>
+            <p style="font-size:.82rem">In-depth timepiece showcases combining expertise with aesthetics.</p>
+          </div>
+          <div style="background:var(--surface);padding:40px 32px">
+            <div style="font-size:2.5rem;margin-bottom:16px">🌸</div>
+            <div class="pillar-title" style="font-size:1.2rem;margin-bottom:8px">Fragrance Campaigns</div>
+            <p style="font-size:.82rem">Sensory-driven campaigns that make audiences smell through the screen.</p>
+          </div>
+          <div style="background:var(--surface);padding:40px 32px">
+            <div style="font-size:2.5rem;margin-bottom:16px">📱</div>
+            <div class="pillar-title" style="font-size:1.2rem;margin-bottom:8px">Social Media Content</div>
+            <p style="font-size:.82rem">Reels, shorts, and social assets crafted for maximum engagement.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ══════════════════════════════════ -->
+<!-- ABOUT PAGE -->
+<!-- ══════════════════════════════════ -->
+<div class="page" id="page-about" style="padding-top:80px">
+  <div style="background:var(--deep);padding:100px 0 60px;border-bottom:1px solid var(--border)">
+    <div class="container">
+      <span class="eyebrow" style="display:block;margin-bottom:20px">The Visionary</span>
+      <h1>About <em style="color:var(--champagne)">Jatin</em></h1>
+    </div>
+  </div>
+  <section style="background:var(--obsidian);padding:0">
+    <div class="about-layout">
+      <div class="about-visual">🧔‍♂️</div>
+      <div class="about-text" style="padding:80px 64px">
+        <span class="eyebrow">Curator · Creator · Connoisseur</span>
+        <h2 style="margin-top:20px">Jatin <em style="color:var(--champagne)">Soni</em></h2>
+        <div class="sec-rule" style="margin:28px 0"></div>
+        <p>Jatin Soni's obsession with watches started with a single question — <em style="color:var(--white-soft)">"Why do some objects outlive their makers?"</em> That question led him deep into the world of horology, then fragrance chemistry, and ultimately to visual storytelling.</p>
+        <p style="margin-top:16px">Today, Jatin runs three interconnected worlds: a curated watch dealership where every piece is personally authenticated; a signature perfume house that bottles his travels and emotions; and a creative studio that produces promotional films for luxury brands.</p>
+        <div class="about-quote">"I don't sell products. I offer experiences that stay with you long after the moment has passed."</div>
+        <div class="about-meta">
+          <div class="about-meta-item"><div class="n">300+</div><div class="l">Watches</div></div>
+          <div class="about-meta-item"><div class="n">12</div><div class="l">Fragrances</div></div>
+          <div class="about-meta-item"><div class="n">50+</div><div class="l">Films</div></div>
+        </div>
+        <div style="margin-top:40px">
+          <a href="#" class="btn btn--gold" onclick="showPage('contact');return false"><span>Work With Jatin</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- FAQ -->
+  <section class="section" style="background:var(--deep)">
+    <div class="container">
+      <div class="sec-head center">
+        <span class="eyebrow">Common Questions</span>
+        <h2>Frequently <em style="color:var(--champagne)">Asked</em></h2>
+        <div class="sec-rule" style="margin:24px auto"></div>
+      </div>
+      <div class="faq-wrap">
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">Are all watches authenticated?<span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>Yes. Every timepiece undergoes rigorous authentication — serial numbers verified, movements inspected, and original documentation confirmed. Authenticity certificates are provided with every purchase.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">How are the perfumes crafted?<span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>Each fragrance is developed with master perfumers using rare raw materials sourced globally — oud from the Middle East, jasmine from Grasse, and unique accords inspired by Jatin's personal experiences.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">Do you ship internationally?<span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>Absolutely. Watches and perfumes ship worldwide via insured premium courier. Watches come in bespoke packaging with full insurance coverage during transit.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">How can I commission a promotional film?<span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>Reach out via the contact form with your brand brief, timeline, and budget. Jatin personally responds to every creative brief within 48 hours.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">Can I request a bespoke perfume creation?<span class="faq-icon">+</span></button>
+          <div class="faq-a"><p>Bespoke fragrance commissions are available on a limited basis. A consultation session is held first to understand your olfactory identity before crafting begins.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ══════════════════════════════════ -->
+<!-- CONTACT PAGE -->
+<!-- ══════════════════════════════════ -->
+<div class="page" id="page-contact" style="padding-top:80px">
+  <div style="background:var(--deep);padding:100px 0 60px;border-bottom:1px solid var(--border)">
+    <div class="container">
+      <span class="eyebrow" style="display:block;margin-bottom:20px">Get In Touch</span>
+      <h1>Begin the <em style="color:var(--champagne)">Conversation</em></h1>
+    </div>
+  </div>
+  <div class="contact-split">
+    <div class="contact-info-side">
+      <span class="eyebrow" style="display:block;margin-bottom:40px">Reach Jatin</span>
+      <div class="contact-detail">
+        <span class="eyebrow">WhatsApp / Phone</span>
+        <h4>+91 99999 99999</h4>
+        <p>Mon – Sat, 10AM – 8PM IST</p>
+      </div>
+      <div class="contact-detail">
+        <span class="eyebrow">Email</span>
+        <h4>jatin@jatinsoni.com</h4>
+        <p>All enquiries answered within 24 hours</p>
+      </div>
+      <div class="contact-detail">
+        <span class="eyebrow">Studio Location</span>
+        <h4>Mumbai, India</h4>
+        <p>Appointments available by prior arrangement</p>
+      </div>
+      <div style="margin-top:40px">
+        <span class="eyebrow" style="display:block;margin-bottom:20px">Follow the Journey</span>
+        <div class="social-row">
+          <a href="#" class="social-link"><svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a>
+          <a href="#" class="social-link"><svg viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.27 6.27 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V9.67a8.2 8.2 0 004.84 1.56V7.78a4.85 4.85 0 01-1.07-.09z"/></svg></a>
+          <a href="#" class="social-link"><svg viewBox="0 0 24 24"><path d="M23.495 6.205a3.007 3.007 0 00-2.088-2.088c-1.87-.501-9.396-.501-9.396-.501s-7.507-.01-9.396.501A3.007 3.007 0 00.527 6.205a31.247 31.247 0 00-.522 5.805 31.247 31.247 0 00.522 5.783 3.007 3.007 0 002.088 2.088c1.868.502 9.396.502 9.396.502s7.506 0 9.396-.502a3.007 3.007 0 002.088-2.088 31.247 31.247 0 00.5-5.783 31.247 31.247 0 00-.5-5.805zM9.609 15.601V8.408l6.264 3.602z"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="contact-form-side">
+      <span class="eyebrow" style="display:block;margin-bottom:40px">Send an Enquiry</span>
+      <div class="form-row">
+        <div class="form-field"><label>First Name</label><input type="text" placeholder="Arjun"/></div>
+        <div class="form-field"><label>Last Name</label><input type="text" placeholder="Kapoor"/></div>
+      </div>
+      <div class="form-field"><label>Email Address</label><input type="email" placeholder="arjun@example.com"/></div>
+      <div class="form-field"><label>Phone / WhatsApp</label><input type="tel" placeholder="+91 98765 43210"/></div>
+      <div class="form-field">
+        <label>I'm Interested In</label>
+        <select>
+          <option>Purchasing a Watch</option>
+          <option>Selling a Watch</option>
+          <option>Signature Perfume Purchase</option>
+          <option>Bespoke Fragrance Commission</option>
+          <option>Promotional Film / Campaign</option>
+          <option>General Enquiry</option>
+        </select>
+      </div>
+      <div class="form-field"><label>Your Message</label><textarea placeholder="Tell me about what you're looking for, your vision, timeline…"></textarea></div>
+      <button class="form-submit" onclick="submitEnquiry()">Send Enquiry</button>
+      <p style="font-size:.62rem;letter-spacing:.08em;color:var(--silver-soft);margin-top:16px">Your information is handled with the same discretion we apply to every luxury transaction.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ADMIN MODAL -->
+<div class="modal-overlay" id="adminModal">
+  <div class="modal">
+    <div class="modal-head">
+      <h3 id="adminModalTitle">Add New Listing</h3>
+      <button class="modal-close" onclick="closeModal()">✕</button>
+    </div>
+    <div class="modal-body" id="adminModalBody"></div>
+    <div class="modal-foot">
+      <a href="#" class="btn btn--ghost" onclick="closeModal();return false"><span>Cancel</span></a>
+      <a href="#" class="btn btn--gold" onclick="saveListing();return false"><span>Save Listing</span></a>
+    </div>
+  </div>
+</div>
+
+<!-- WHATSAPP FLOAT -->
+<div class="wa-float">
+  <div class="wa-label">Chat with Jatin</div>
+  <a href="https://wa.me/919999999999?text=Hello%20Jatin,%20I%20am%20interested%20in%20your%20collection." target="_blank" class="wa-btn">
+    <svg viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12 0C5.373 0 0 5.373 0 12c0 2.127.553 4.124 1.523 5.858L0 24l6.334-1.499A11.96 11.96 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.006-1.37l-.36-.213-3.73.882.938-3.629-.234-.375A9.817 9.817 0 012.182 12c0-5.421 4.397-9.818 9.818-9.818 5.421 0 9.818 4.397 9.818 9.818 0 5.421-4.397 9.818-9.818 9.818z"/></svg>
+  </a>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <div class="name">Jatin Soni</div>
+      <div class="tag">Fine Watches · Perfumes · Creative Direction</div>
+      <p>Curator of rare timepieces, creator of signature fragrances, and director of premium promotional content based in Mumbai, India.</p>
+      <div class="social-row" style="margin-top:24px">
+        <a href="#" class="social-link"><svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a>
+        <a href="#" class="social-link"><svg viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.27 6.27 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V9.67a8.2 8.2 0 004.84 1.56V7.78a4.85 4.85 0 01-1.07-.09z"/></svg></a>
+        <a href="#" class="social-link"><svg viewBox="0 0 24 24"><path d="M23.495 6.205a3.007 3.007 0 00-2.088-2.088c-1.87-.501-9.396-.501-9.396-.501s-7.507-.01-9.396.501A3.007 3.007 0 00.527 6.205a31.247 31.247 0 00-.522 5.805 31.247 31.247 0 00.522 5.783 3.007 3.007 0 002.088 2.088c1.868.502 9.396.502 9.396.502s7.506 0 9.396-.502a3.007 3.007 0 002.088-2.088 31.247 31.247 0 00.5-5.783 31.247 31.247 0 00-.5-5.805zM9.609 15.601V8.408l6.264 3.602z"/></svg></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h5>Watches</h5>
+      <a href="#" onclick="showPage('watches')">Full Collection</a>
+      <a href="#" onclick="showPage('watches')">Swiss Timepieces</a>
+      <a href="#" onclick="showPage('watches')">Luxury Pieces</a>
+      <a href="#" onclick="showPage('watches')">Sell Your Watch</a>
+    </div>
+    <div class="footer-col">
+      <h5>Perfumes</h5>
+      <a href="#" onclick="showPage('perfumes')">All Fragrances</a>
+      <a href="#" onclick="showPage('perfumes')">For Him</a>
+      <a href="#" onclick="showPage('perfumes')">For Her</a>
+      <a href="#" onclick="showPage('perfumes')">Bespoke</a>
+    </div>
+    <div class="footer-col">
+      <h5>Studio</h5>
+      <a href="#" onclick="showPage('creative')">Promotional Films</a>
+      <a href="#" onclick="showPage('creative')">Brand Campaigns</a>
+      <a href="#" onclick="showPage('about')">About Jatin</a>
+      <a href="#" onclick="showPage('contact')">Contact</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Jatin Soni. All Rights Reserved. Designed with obsession.</p>
+    <p style="font-size:.58rem;letter-spacing:.1em;color:var(--border2)">Mumbai, India · Privacy Policy · Terms</p>
+  </div>
+</footer>
+
+<script>
+// ── CURSOR ──
+const dot=document.getElementById('cursorDot');
+const ring=document.getElementById('cursorRing');
+document.addEventListener('mousemove',e=>{
+  dot.style.transform=`translate(${e.clientX}px,${e.clientY}px) translate(-50%,-50%)`;
+  ring.style.transform=`translate(${e.clientX}px,${e.clientY}px) translate(-50%,-50%)`;
+});
+
+// ── DATA ──
+const watches=[
+  {id:1,brand:"Rolex",name:"Submariner Date",ref:"126610LN",price:1250000,category:"Swiss",type:"Luxury",movement:"Automatic",caseDiam:"41mm",water:"300m",condition:"Excellent",tag:"exclusive",emoji:"⌚",year:2022},
+  {id:2,brand:"Omega",name:"Seamaster 300",ref:"234.30.41.21",price:480000,category:"Swiss",type:"Sport",movement:"Co-Axial",caseDiam:"41mm",water:"300m",condition:"Mint",tag:"new",emoji:"🕰️",year:2023},
+  {id:3,brand:"Grand Seiko",name:"SLGH005 White Birch",ref:"SLGH005",price:750000,category:"Japanese",type:"Dress",movement:"Hi-Beat 36000",caseDiam:"40mm",water:"100m",condition:"Like New",tag:"limited",emoji:"⌚",year:2021},
+  {id:4,brand:"Patek Philippe",name:"Calatrava 5196",ref:"5196G-001",price:3800000,category:"Swiss",type:"Luxury",movement:"Manual Wind",caseDiam:"37mm",water:"30m",condition:"Excellent",tag:"exclusive",emoji:"🕰️",year:2020},
+  {id:5,brand:"IWC",name:"Portugieser Chrono",ref:"IW371615",price:650000,category:"Swiss",type:"Dress",movement:"Automatic",caseDiam:"41mm",water:"30m",condition:"Very Good",tag:"",emoji:"⌚",year:2021},
+  {id:6,brand:"TAG Heuer",name:"Carrera Heuer 02",ref:"CBN2A1B",price:320000,category:"Swiss",type:"Sport",movement:"Automatic",caseDiam:"44mm",water:"100m",condition:"Mint",tag:"new",emoji:"⌚",year:2024},
+  {id:7,brand:"Seiko",name:"Presage Sharp Edged",ref:"SPB169J1",price:85000,category:"Japanese",type:"Dress",movement:"Automatic",caseDiam:"38mm",water:"100m",condition:"New",tag:"new",emoji:"🕰️",year:2024},
+  {id:8,brand:"A. Lange & Söhne",name:"Saxonia Thin",ref:"201.027",price:4200000,category:"Swiss",type:"Luxury",movement:"Manual Wind",caseDiam:"37mm",water:"30m",condition:"Excellent",tag:"limited",emoji:"⌚",year:2019},
+];
+
+const perfumes=[
+  {id:1,name:"Noir Absolu",house:"House of Jatin",gender:"Men",price:8500,size:"100ml",accord:"Dark · Woody · Smoky",notes:["Oud","Black Pepper","Vetiver","Amber"],emoji:"🖤",concentration:"EDP",longevity:"12–14h"},
+  {id:2,name:"Saffron Royale",house:"House of Jatin",gender:"Unisex",price:9800,size:"75ml",accord:"Spicy · Floral · Oriental",notes:["Saffron","Rose","Sandalwood","Musk"],emoji:"🌸",concentration:"Parfum",longevity:"16–20h"},
+  {id:3,name:"Aqua Infinita",house:"House of Jatin",gender:"Men",price:6200,size:"100ml",accord:"Fresh · Marine · Citrus",notes:["Bergamot","Sea Salt","Cedar","Ambergris"],emoji:"💧",concentration:"EDT",longevity:"6–8h"},
+  {id:4,name:"Velvet Iris",house:"House of Jatin",gender:"Women",price:11000,size:"50ml",accord:"Powdery · Floral · Elegant",notes:["Iris","Violet","White Musk","Cashmere"],emoji:"💜",concentration:"Parfum",longevity:"18–24h"},
+  {id:5,name:"Cedar Rebellion",house:"House of Jatin",gender:"Men",price:7400,size:"100ml",accord:"Earthy · Smoky · Bold",notes:["Cedarwood","Tobacco","Leather","Benzoin"],emoji:"🌲",concentration:"EDP",longevity:"10–12h"},
+  {id:6,name:"Golden Hour",house:"House of Jatin",gender:"Unisex",price:10500,size:"75ml",accord:"Warm · Sweet · Radiant",notes:["Tonka","Vanilla","Jasmine","Caramel"],emoji:"✨",concentration:"EDP",longevity:"12–16h"},
+];
+
+const videos=[
+  {id:1,title:"Rolex Submariner — The Deep Blue Manifesto",cat:"Watch Review",views:"2.1M",dur:"8:45",emoji:"⌚",featured:true},
+  {id:2,title:"Noir Absolu — A Fragrance Film",cat:"Fragrance Campaign",views:"890K",dur:"3:20",emoji:"🖤",featured:false},
+  {id:3,title:"The Art of Swiss Watchmaking",cat:"Documentary",views:"1.4M",dur:"14:30",emoji:"🎬",featured:false},
+  {id:4,title:"Golden Hour — Saffron Royale Launch",cat:"Brand Film",views:"560K",dur:"2:45",emoji:"🌸",featured:false},
+  {id:5,title:"Luxury Brand Campaign — Designer X",cat:"Brand Campaign",views:"3.2M",dur:"1:15",emoji:"✨",featured:false},
+];
+
+const testimonials=[
+  {name:"Aryan Mehta",role:"Watch Collector, Mumbai",text:"Jatin's knowledge of horology is extraordinary. He sourced a Grand Seiko I'd been hunting for two years — authenticated perfectly, delivered immaculately.",stars:5,init:"AM"},
+  {name:"Priya Rathore",role:"Fragrance Enthusiast, Delhi",text:"Velvet Iris has become my signature. The longevity is unreal — I still receive compliments 20 hours after application. Truly a masterpiece.",stars:5,init:"PR"},
+  {name:"Karan Oberoi",role:"Brand Director, Luxury Group",text:"The promotional film Jatin created for our product launch was beyond cinematic. It drove a 340% spike in pre-orders. Pure genius.",stars:5,init:"KO"},
+];
+
+// ── FORMAT ──
+const fmtPrice=n=>new Intl.NumberFormat('en-IN',{style:'currency',currency:'INR',maximumFractionDigits:0}).format(n);
+
+// ── WATCH CARD ──
+function watchCard(w){
+  const tagHtml=w.tag?`<span class="watch-card-tag ${w.tag==='limited'?'tag-limited':w.tag==='new'?'tag-new':'tag-exclusive'}">${w.tag==='limited'?'Limited':'new'===w.tag?'New':'Exclusive'}</span>`:'';
+  return`<div class="watch-card">
+    <div class="watch-card-img">${tagHtml}${w.emoji}</div>
+    <div class="watch-card-body">
+      <div class="watch-brand">${w.brand} · ${w.year}</div>
+      <div class="watch-name">${w.name}</div>
+      <div class="watch-ref">Ref. ${w.ref}</div>
+      <div class="watch-price">${fmtPrice(w.price)}</div>
+      <div class="watch-specs">
+        <span class="watch-spec">⚙️ ${w.movement}</span>
+        <span class="watch-spec">📐 ${w.caseDiam}</span>
+        <span class="watch-spec">💧 ${w.water}</span>
+        <span class="watch-spec">✅ ${w.condition}</span>
+      </div>
+    </div>
+    <div class="watch-card-footer">
+      <div class="wc-btn primary" onclick="enquireWatch(${w.id})">Enquire</div>
+      <div class="wc-btn ghost" onclick="waWatch(${w.id})">WhatsApp</div>
+    </div>
+  </div>`;
+}
+
+// ── PERF CARD ──
+function perfCard(p){
+  return`<div class="perf-card">
+    <div class="perf-card-img"><span class="perf-gender-tag">${p.gender}</span>${p.emoji}</div>
+    <div class="perf-card-body">
+      <div class="perf-house">${p.house}</div>
+      <div class="perf-name">${p.name}</div>
+      <div class="perf-accord">${p.accord}</div>
+      <div class="perf-price">${fmtPrice(p.price)} <span style="font-size:.9rem;color:var(--silver-soft)">/ ${p.size}</span></div>
+      <div class="perf-notes">${p.notes.map(n=>`<span class="perf-note">${n}</span>`).join('')}</div>
+      <div style="display:flex;gap:16px;margin-bottom:16px">
+        <span class="watch-spec">🧪 ${p.concentration}</span>
+        <span class="watch-spec">⏱️ ${p.longevity}</span>
+      </div>
+    </div>
+    <div style="padding:0 28px 24px">
+      <button class="perf-cta" onclick="enquirePerf(${p.id})">Add to Wishlist — Enquire</button>
+    </div>
+  </div>`;
+}
+
+// ── VIDEO CARD ──
+function vidCard(v,featured=false){
+  if(v.featured){return`<div class="vid-card" style="grid-column:span 2;aspect-ratio:21/7">
+    <div class="vid-bg">${v.emoji}</div>
+    <div class="vid-overlay"></div>
+    <div class="play-circle"><svg viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg></div>
+    <div class="vid-content">
+      <div class="vid-cat">${v.cat}</div>
+      <div class="vid-title" style="font-size:2.4rem">${v.title}</div>
+      <div class="vid-meta">${v.views} views · ${v.dur}</div>
+    </div>
+  </div>`;}
+  return`<div class="vid-card">
+    <div class="vid-bg">${v.emoji}</div>
+    <div class="vid-overlay"></div>
+    <div class="play-circle"><svg viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg></div>
+    <div class="vid-content">
+      <div class="vid-cat">${v.cat}</div>
+      <div class="vid-title">${v.title}</div>
+      <div class="vid-meta">${v.views} views · ${v.dur}</div>
+    </div>
+  </div>`;
+}
+
+// ── RENDER ──
+function renderHomeWatches(){
+  document.getElementById('homeWatchGrid').innerHTML=watches.filter(w=>w.tag==='exclusive'||w.tag==='limited').slice(0,3).map(watchCard).join('');
+}
+function renderHomePerfs(){
+  document.getElementById('homePerfGrid').innerHTML=perfumes.slice(0,4).map(perfCard).join('');
+}
+function renderHomeVids(){
+  document.getElementById('homeVidGrid').innerHTML=videos.map(v=>vidCard(v)).join('');
+}
+function renderAllWatches(list){
+  const l=list||watches;
+  if(document.getElementById('watchResultsCount'))document.getElementById('watchResultsCount').textContent=`${l.length} Timepiece${l.length!==1?'s':''} Available`;
+  document.getElementById('allWatchGrid').innerHTML=l.map(watchCard).join('');
+}
+function renderAllPerfs(list){
+  document.getElementById('allPerfGrid').innerHTML=(list||perfumes).map(perfCard).join('');
+}
+function renderAllVids(){
+  document.getElementById('allVidGrid').innerHTML=videos.map(v=>vidCard(v)).join('');
+}
+function renderTests(){
+  document.getElementById('testGrid').innerHTML=testimonials.map(t=>`
+    <div class="test-card">
+      <div class="test-stars">${'<span class="test-star">★</span>'.repeat(t.stars)}</div>
+      <div class="test-quote">"${t.text}"</div>
+      <div class="test-divider"></div>
+      <div class="test-author-name">${t.name}</div>
+      <div class="test-author-role">${t.role}</div>
+    </div>`).join('');
+}
+
+// ── FILTERS ──
+function filterWatches(cat,btn){
+  document.querySelectorAll('.watch-filter-btn').forEach(b=>b.classList.remove('active'));
+  if(btn)btn.classList.add('active');
+  const list=cat==='all'?watches:watches.filter(w=>w.category===cat||w.type===cat);
+  renderAllWatches(list);
+}
+function filterPerfs(gender,btn){
+  document.querySelectorAll('#page-perfumes .watch-filter-btn').forEach(b=>b.classList.remove('active'));
+  if(btn)btn.classList.add('active');
+  const list=gender==='all'?perfumes:perfumes.filter(p=>p.gender===gender||p.gender==='Unisex');
+  renderAllPerfs(list);
+}
+
+// ── PAGE ROUTING ──
+function showPage(p){
+  document.querySelectorAll('.page').forEach(el=>el.classList.remove('active'));
+  document.getElementById('page-'+p).classList.add('active');
+  ['watches','perfumes','creative','contact'].forEach(k=>{
+    const el=document.getElementById('nav-'+k);
+    if(el)el.classList.toggle('active',k===p);
+  });
+  window.scrollTo({top:0,behavior:'smooth'});
+  if(p==='home'){renderHomeWatches();renderHomePerfs();renderHomeVids();renderTests();}
+  if(p==='watches')renderAllWatches();
+  if(p==='perfumes')renderAllPerfs();
+  if(p==='creative')renderAllVids();
+}
+
+// ── NAV SCROLL ──
+window.addEventListener('scroll',()=>{
+  document.getElementById('mainNav').classList.toggle('scrolled',window.scrollY>60);
+});
+
+// ── MOBILE MENU ──
+function toggleMenu(){document.getElementById('mobileMenu').classList.toggle('open');}
+
+// ── FAQ ──
+function toggleFaq(btn){btn.closest('.faq-item').classList.toggle('open');}
+
+// ── ADMIN MODAL ──
+let curType='watch';
+function openAdminModal(type){
+  curType=type;
+  document.getElementById('adminModalTitle').textContent=type==='watch'?'Add New Timepiece':'Add New Fragrance';
+  document.getElementById('adminModalBody').innerHTML=type==='watch'?watchForm():perfForm();
+  document.getElementById('adminModal').classList.add('open');
+}
+function closeModal(){document.getElementById('adminModal').classList.remove('open');}
+function watchForm(){
+  return`<div class="form-row"><div class="form-field"><label>Brand</label><input type="text" placeholder="Rolex"/></div><div class="form-field"><label>Model Name</label><input type="text" placeholder="Submariner"/></div></div>
+  <div class="form-row"><div class="form-field"><label>Reference No.</label><input type="text" placeholder="126610LN"/></div><div class="form-field"><label>Year</label><input type="number" placeholder="2023"/></div></div>
+  <div class="form-row"><div class="form-field"><label>Price (₹)</label><input type="number" placeholder="1250000"/></div><div class="form-field"><label>Category</label><select><option>Swiss</option><option>Japanese</option></select></div></div>
+  <div class="form-row"><div class="form-field"><label>Movement</label><input type="text" placeholder="Automatic"/></div><div class="form-field"><label>Case Diameter</label><input type="text" placeholder="41mm"/></div></div>
+  <div class="form-row"><div class="form-field"><label>Condition</label><select><option>Mint</option><option>Excellent</option><option>Very Good</option></select></div><div class="form-field"><label>Tag</label><select><option value="">None</option><option>new</option><option>limited</option><option>exclusive</option></select></div></div>`;
+}
+function perfForm(){
+  return`<div class="form-field"><label>Fragrance Name</label><input type="text" placeholder="Noir Absolu"/></div>
+  <div class="form-row"><div class="form-field"><label>Price (₹)</label><input type="number" placeholder="8500"/></div><div class="form-field"><label>Size</label><input type="text" placeholder="100ml"/></div></div>
+  <div class="form-row"><div class="form-field"><label>Gender</label><select><option>Men</option><option>Women</option><option>Unisex</option></select></div><div class="form-field"><label>Concentration</label><select><option>EDP</option><option>EDT</option><option>Parfum</option></select></div></div>
+  <div class="form-field"><label>Accord (brief descriptor)</label><input type="text" placeholder="Dark · Woody · Smoky"/></div>
+  <div class="form-field"><label>Top Notes (comma separated)</label><input type="text" placeholder="Oud, Black Pepper, Vetiver"/></div>
+  <div class="form-field"><label>Longevity</label><input type="text" placeholder="12–14h"/></div>`;
+}
+function saveListing(){
+  closeModal();
+  showToast(`✦ ${curType==='watch'?'Timepiece':'Fragrance'} listing saved and published to the collection.`);
+}
+
+// ── ENQUIRIES ──
+function enquireWatch(id){const w=watches.find(x=>x.id===id);showToast(`✦ Enquiry submitted for ${w.brand} ${w.name}. Jatin will contact you within 24h.`);}
+function waWatch(id){const w=watches.find(x=>x.id===id);window.open(`https://wa.me/919999999999?text=Hello Jatin, I am interested in the ${w.brand} ${w.name} (Ref ${w.ref}). Please share more details.`,'_blank');}
+function enquirePerf(id){const p=perfumes.find(x=>x.id===id);showToast(`✦ ${p.name} added to your enquiry. We'll reach out shortly.`);}
+function submitEnquiry(){showToast('✦ Enquiry received. Jatin will personally respond within 24 hours.');}
+
+// ── TOAST ──
+function showToast(msg){
+  const t=document.getElementById('toast');
+  t.textContent=msg;
+  t.classList.add('show');
+  setTimeout(()=>t.classList.remove('show'),4500);
+}
+
+// ── INIT ──
+document.addEventListener('DOMContentLoaded',()=>{
+  renderHomeWatches();
+  renderHomePerfs();
+  renderHomeVids();
+  renderTests();
+});
+</script>
+</body>
+</html>
